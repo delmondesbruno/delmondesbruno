@@ -33,6 +33,29 @@
 
 [Todos os certificados e treinamentos da PRODAM](./certificados/README.md)
 
+<!-- certifications:start -->
+## Meus certificados e medalhas de IA
+
+**Competências Digitais Essenciais e Inteligência Artificial para o Sucesso Acadêmico — 84h**
+
+Concluí essa disciplina de nivelamento em **04/12/2026**, com carga de **84 horas**.
+
+[Ver certificado](https://github.com/delmondesbruno/certifications/blob/main/artificial-intelligence/competencias-digitais-essenciais-e-ia-84h.pdf) · [Validação oficial](https://certificados.cruzeirodosulvirtual.com.br/alunos/validar/0fc33c9b098fbfbd4d315aba30ddcecc)
+
+O portal confirma a validade, mas exibe “Cruzeiro HUB” e “0 horas”; o documento informa o título acima e 84 horas.
+
+| Medalha digital · Universidade Cruzeiro do Sul | Carga horária | Credencial oficial |
+| --- | --- | --- |
+| Mestre em Engenharia de Prompt e Colaboração com IA | 4h | [Consultar](https://www3.cruzeirodosulvirtual.com.br/badges/exibir/81f18697-58f1-4fdf-be54-0ee0fbc8927c) |
+| Arquiteto de IA e Responsabilidade Digital | 4h | [Consultar](https://www3.cruzeirodosulvirtual.com.br/badges/exibir/792ec6a0-5f03-43ff-aca9-3ce4566412c3) |
+| Explorador do Universo Digital e IA | 4h | [Consultar](https://www3.cruzeirodosulvirtual.com.br/badges/exibir/f68f499b-0c10-45fb-a724-7a0b2b35103e) |
+| Especialista em Estratégia e Ética Digital | 4h | [Consultar](https://www3.cruzeirodosulvirtual.com.br/badges/exibir/03a9d306-82da-438d-91c0-7336cb5a2c70) |
+
+Os títulos das medalhas identificam credenciais de aprendizagem e não representam titulações acadêmicas ou cargos profissionais.
+
+[Acervo de certificados e medalhas](https://github.com/delmondesbruno/certifications)
+<!-- certifications:end -->
+
 <details>
 <summary>Sobre mim — versão em texto</summary>
 
